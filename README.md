@@ -14,7 +14,7 @@ Bajo los siguientes términos:
 - CompartirIgual: Si remezcla, transforma o crea a partir del material, debe distribuir su contribución bajo la misma licencia del original.
 Texto legal completo: https://creativecommons.org
 
-## La pieza final, XR Animator
+# La pieza final, XR Animator
 
 ### (a) ¿Qué es XR Animator?
 XR Animator es una aplicación gratuita y de código abierto (desarrollada por [ButzYung en GitHub](https://github.com)) diseñada para animar avatares 3D en tiempo real utilizando únicamente una cámara web estándar o videos pregrabados.
